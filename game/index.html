@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Loop GP — a dusk festival kart racer</title>
+<style>
+  html,body{margin:0;padding:0;background:#14102b;height:100%;overflow:hidden;
+    font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;color:#fff7e6}
+  #wrap{position:fixed;inset:0;display:grid;place-items:center;
+    background:radial-gradient(1200px 700px at 50% 30%,#3a2a6b 0%,#1d1745 55%,#100c26 100%)}
+  canvas{width:min(100vw,160vh);height:min(62.5vw,100vh);display:block;
+    box-shadow:0 24px 80px rgba(0,0,0,.55);border-radius:10px;background:#241a4d}
+  #hint{position:fixed;left:0;right:0;bottom:6px;text-align:center;font-size:13px;
+    color:#cfc4ff;opacity:.85;pointer-events:none;text-shadow:0 1px 4px #000}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="800"></canvas></div>
+<div id="hint">Lantern Loop GP · drive W A S D / arrows · drift Shift · item Space · camera C · pause P · restart R</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
